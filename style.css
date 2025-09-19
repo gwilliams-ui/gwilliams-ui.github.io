@@ -1,0 +1,33 @@
+nav {
+    background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%);
+    padding: 15px 0;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700;
+    text-decoration: underline;
+}
+
+body {
+    background-image: url(Background\ for\ website.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.text-style {
+    font-family: 'Arial', sans-serif;
+    color: white;
+    line-height: 1.6;
+    margin: 20px;
+}
